@@ -12,7 +12,7 @@ import {
 import rawData from "@/data/websiteData.json";
 import type { OrnelWebsiteData } from "@/types/website";
 
-const websiteData = rawData as OrnelWebsiteData;
+const websiteData = rawData as unknown as OrnelWebsiteData;
 const about =
   websiteData.categories.FashionLuxury.sections.About.variants.OrnelAbout1;
 
@@ -72,14 +72,14 @@ export function AboutSection({ showCta = true }: { showCta?: boolean }) {
   return (
     <section
       ref={sectionRef}
-      className="overflow-hidden bg-white py-8 sm:py-12 lg:py-14"
+      className="overflow-hidden bg-white py-6 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto grid max-w-[1700px] grid-cols-1 items-center gap-7 px-4 sm:gap-9 sm:px-6 lg:grid-cols-[631fr_767fr] lg:gap-[5%] lg:px-[6.6%]">
+      <div className="mx-auto grid max-w-[1700px] grid-cols-1 items-center gap-6 px-3 sm:gap-9 sm:px-6 lg:grid-cols-[631fr_767fr] lg:gap-[5%] lg:px-[6.6%]">
         <motion.div
           initial={initial}
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
-          className="relative mx-auto aspect-[4/3.6] w-full max-w-[350px] sm:aspect-[631/600] sm:max-w-[580px]"
+          className="relative mx-auto aspect-[4/3.6] w-full max-w-[300px] sm:aspect-[631/600] sm:max-w-[540px]"
         >
           <div
             aria-hidden="true"
@@ -149,23 +149,23 @@ export function AboutSection({ showCta = true }: { showCta?: boolean }) {
           viewport={{ once: true, amount: 0.2 }}
           className="min-w-0 text-left"
         >
-          <motion.div variants={rise} className="flex items-center gap-3 sm:gap-7">
-            <span className="font-[family-name:var(--font-sans-accent)] text-xs font-medium uppercase tracking-[0.26em] text-neutral-900 sm:text-sm sm:tracking-[0.42em] xl:text-lg">
+          <motion.div variants={rise} className="flex items-center gap-3 sm:gap-4">
+            <span className="font-[family-name:var(--font-sans-accent)] text-[10px] font-medium uppercase tracking-[0.24em] text-neutral-900 sm:text-xs sm:tracking-[0.32em]">
               {about.badge}
             </span>
             <motion.span
               variants={drawX}
               aria-hidden="true"
-              className="h-px w-12 origin-left bg-neutral-300 sm:w-28"
+              className="h-px w-10 origin-left bg-neutral-300 sm:w-20"
             />
           </motion.div>
 
-          <h2 className="mt-3 font-[family-name:var(--font-serif)] text-[clamp(1.15rem,4.5vw,3.15rem)] font-bold uppercase leading-[1.12] tracking-[0.01em] text-[#111216] sm:mt-5 sm:text-[clamp(1.85rem,3.1vw,3.15rem)] sm:leading-[1.15]">
+          <h2 className="mt-2 font-[family-name:var(--font-serif)] text-[clamp(1.5rem,3.4vw,2.9rem)] font-bold leading-[1.12] text-[#111216] sm:mt-3">
             {about.titleLines.slice(0, 3).map((line: string) => (
               <motion.span
                 key={line}
                 variants={rise}
-                className="block whitespace-nowrap"
+                className="block"
               >
                 {line}
               </motion.span>
@@ -174,16 +174,16 @@ export function AboutSection({ showCta = true }: { showCta?: boolean }) {
 
           <motion.p
             variants={rise}
-            className="mt-3 max-w-[760px] font-[family-name:var(--font-sans-accent)] text-sm leading-[1.6] text-neutral-700 sm:mt-5 sm:text-[clamp(0.95rem,1.3vw,1.35rem)] sm:leading-[1.65]"
+            className="mt-2.5 max-w-[640px] font-[family-name:var(--font-sans-accent)] text-xs leading-relaxed text-neutral-600 sm:mt-3 sm:text-sm"
           >
             {about.description}
           </motion.p>
 
           {showCta && (
-            <motion.div variants={rise} className="mt-5 sm:mt-7">
+            <motion.div variants={rise} className="mt-4 sm:mt-6">
               <Link
                 href={about.ctaHref}
-                className="group relative inline-block overflow-hidden bg-[#bcbec3] px-6 py-3 font-[family-name:var(--font-sans-accent)] text-xs font-medium uppercase tracking-[0.16em] text-neutral-900 transition-colors duration-500 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neutral-900 sm:px-9 sm:py-4 sm:text-sm sm:tracking-[0.18em]"
+                className="group relative inline-block overflow-hidden bg-[#bcbec3] px-5 py-2.5 font-[family-name:var(--font-sans-accent)] text-[11px] font-medium uppercase tracking-[0.16em] text-neutral-900 transition-colors duration-500 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neutral-900 sm:px-7 sm:py-3 sm:text-xs sm:tracking-[0.18em]"
               >
                 <span
                   aria-hidden="true"
