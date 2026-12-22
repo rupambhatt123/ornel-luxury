@@ -1,0 +1,1032 @@
+{
+  "common": {
+    "siteName": "ORNEL",
+    "tagline": "FASHION & LUXURY",
+    "phone": "+1 000 000 000",
+    "email": "support@xyz.com",
+    "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
+    "socialLinks": {
+      "youtube": "https://youtube.com",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://whatsapp.com"
+    }
+  },
+  "categories": {
+    "FashionLuxury": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "OrnelHeader1",
+            "Footer": "OrnelFooter1"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                { "key": "Banner", "component": "OrnelBanner1" },
+                { "key": "About", "component": "OrnelAbout1" },
+                { "key": "Collections", "component": "OrnelCollections1" },
+                { "key": "Products", "component": "OrnelProducts1" },
+                { "key": "Brands", "component": "OrnelBrands1" },
+                { "key": "Testimonials", "component": "OrnelTestimonials1" },
+                { "key": "CtaBanner", "component": "OrnelCtaBanner1" },
+                { "key": "Blog", "component": "OrnelBlog1" }
+              ]
+            },
+            "about": { "components": [{ "key": "About", "component": "OrnelAbout1" }] },
+            "collections": { "components": [{ "key": "Collections", "component": "OrnelCollections1" }] },
+            "products": { "components": [{ "key": "Products", "component": "OrnelProducts1" }] },
+            "brands": { "components": [{ "key": "Brands", "component": "OrnelBrands1" }] },
+            "blog": { "components": [{ "key": "Blog", "component": "OrnelBlog1" }] }
+          }
+        }
+      },
+      "sections": {
+        "Header": {
+          "variants": {
+            "OrnelHeader1": {
+              "logo": "/logo.png",
+              "navLinks": [
+                { "title": "Home", "path": "/" },
+                { "title": "About Us", "path": "/about" },
+                {
+                  "title": "Our Collections",
+                  "path": "/collections",
+                  "children": [
+                    { "title": "Men's Fashion", "path": "/collections/mens-fashion" },
+                    { "title": "Women's Fashion", "path": "/collections/womens-fashion" },
+                    { "title": "Fine Jewellery", "path": "/collections/fine-jewellery" },
+                    { "title": "Luxury Accessories", "path": "/collections/luxury-accessories" }
+                  ]
+                },
+                {
+                  "title": "Products",
+                  "path": "/products",
+                  "children": [
+                    { "title": "Classic Tailored Suit", "path": "/products/classic-tailored-suit" },
+                    { "title": "Embroidered Saree", "path": "/products/embroidered-saree" },
+                    { "title": "Diamond Necklace Set", "path": "/products/diamond-necklace-set" },
+                    { "title": "Designer Handbag", "path": "/products/designer-handbag" }
+                  ]
+                },
+                { "title": "Gallery", "path": "/gallery" },
+                { "title": "Brands", "path": "/brands" },
+                { "title": "Faqs", "path": "/faqs" },
+                { "title": "Blogs", "path": "/blogs" },
+                { "title": "Contact Us", "path": "/contact" },
+                { "title": "Our Team", "path": "/team" }
+              ],
+              "ctaButton": { "text": "Enquire Now", "path": "/enquire" }
+            }
+          }
+        },
+        "Banner": {
+          "variants": {
+            "OrnelBanner1": {
+              "eyebrow": "Simple & Elegant",
+              "titleLines": ["GLAMOROUS & ELEGANT", "GEMSTONE JEWELRY"],
+              "ctaLabel": "OUR COLLECTIONS",
+              "ctaHref": "/collections",
+              "backgroundImage": "/banner.webp"
+            }
+          }
+        },
+        "PageBanner": {
+          "variants": {
+            "OrnelPageBanner1": {
+              "title": "About Us",
+              "image": "/about1.webp",
+              "breadcrumbs": [
+                { "label": "Home", "href": "/" },
+                { "label": "About Us" }
+              ]
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "OrnelAbout1": {
+              "badge": "ABOUT US",
+              "titleLines": ["A LEGACY OF", "FASHION, CRAFTSMANSHIP", "& TIMELESS STYLE"],
+              "description": "At Ornel, we bring together contemporary fashion and exquisite craftsmanship to create collections that celebrate individuality and refined elegance. Every piece is thoughtfully designed with premium materials, meticulous detail and a passion for enduring style.",
+              "ctaLabel": "READ MORE",
+              "ctaHref": "/about",
+              "primaryImage": "/about1.webp",
+              "secondaryImage": "/about2.webp"
+            }
+          }
+        },
+        "VisionMission": {
+          "variants": {
+            "OrnelVisionMission1": {
+              "vision": {
+                "badge": "OUR VISION",
+                "titleLines": ["A More Elegant", "& Inspired Tomorrow"],
+                "description": "To be a leading and trusted fashion and luxury brand, recognized for our timeless designs, exceptional craftsmanship and a commitment to creating lasting value for our customers worldwide.",
+                "primaryImage": "/about2.webp",
+                "secondaryImage": "/r2.webp",
+                "pillars": [
+                  { "id": "v1", "labelLines": ["Timeless", "Designs"], "icon": "diamond" },
+                  { "id": "v2", "labelLines": ["Uncompromising", "Quality"], "icon": "badge" },
+                  { "id": "v3", "labelLines": ["Lasting", "Customer Trust"], "icon": "users" }
+                ]
+              },
+              "mission": {
+                "badge": "OUR MISSION",
+                "titleLines": ["Crafting Timeless", "Luxury Daily"],
+                "description": "To deliver refined jewellery and fashion pieces through ethical sourcing, skilled artisans, and attentive service.",
+                "primaryImage": "/b1.webp",
+                "secondaryImage": "/j.webp",
+                "pillars": [
+                  { "id": "m1", "labelLines": ["Ethical", "Sourcing"], "icon": "leaf" },
+                  { "id": "m2", "labelLines": ["Artisan", "Craft"], "icon": "handshake" },
+                  { "id": "m3", "labelLines": ["Global", "Growth"], "icon": "trending" }
+                ]
+              }
+            }
+          }
+        },
+        "Collections": {
+          "variants": {
+            "OrnelCollections1": {
+              "badge": "OUR COLLECTIONS",
+              "title": "Explore Our Signature Collections",
+              "subtitle": "A curated range of fashion, jewellery and luxury accessories designed for timeless elegance.",
+              "description": "Refined silhouettes and luminous detailing crafted for both milestone celebrations and everyday elegance.",
+              "ctaLabel": "VIEW ALL COLLECTIONS",
+              "ctaHref": "/collections",
+              "items": [
+                { "id": "c1", "slug": "mens-fashion", "title": "Men's Fashion", "image": "/men.webp" },
+                { "id": "c2", "slug": "womens-fashion", "title": "Women's Fashion", "image": "/women.webp" },
+                { "id": "c3", "slug": "fine-jewellery", "title": "Fine Jewellery", "image": "/j.webp" },
+                { "id": "c4", "slug": "luxury-accessories", "title": "Luxury Accessories", "image": "/luxury.webp" }
+              ],
+              "detailItems": [
+                { "id": "d1", "slug": "necklaces-collection", "title": "Necklaces Collection", "image": "/b2.webp" },
+                { "id": "d2", "slug": "mens-fashion-collection", "title": "Men's Fashion Collection", "image": "/men.webp" },
+                { "id": "d3", "slug": "womens-fashion-collection", "title": "Women's Fashion Collection", "image": "/women.webp" },
+                { "id": "d4", "slug": "accessories-collection", "title": "Accessories Collection", "image": "/luxury.webp" }
+              ],
+              "values": [
+                { "id": "cv1", "labelLines": ["Premium", "Craftsmanship"], "icon": "diamond" },
+                { "id": "cv2", "labelLines": ["Curated", "Styles"], "icon": "hanger" },
+                { "id": "cv3", "labelLines": ["Timeless", "Designs"], "icon": "award" },
+                { "id": "cv4", "labelLines": ["Ethically", "Sourced"], "icon": "leaf" }
+              ]
+            }
+          }
+        },
+        "Products": {
+          "variants": {
+            "OrnelProducts1": {
+              "badge": "OUR PRODUCTS",
+              "title": "Our Featured Products",
+              "subtitle": "A handpicked selection of premium fashion, jewellery and luxury accessories.",
+              "catalogTitle": "Rings Collection",
+              "catalogSubtitle": "A stunning range of rings crafted with fine detail, timeless style, and modern elegance.",
+              "items": [
+                { "id": "p1", "slug": "classic-tailored-suit", "category": "MEN'S FASHION", "title": "Classic Tailored Suit", "image": "/b3.webp" },
+                { "id": "p2", "slug": "embroidered-saree", "category": "WOMEN'S FASHION", "title": "Embroidered Saree", "image": "/women.webp" },
+                { "id": "p3", "slug": "diamond-necklace-set", "category": "FINE JEWELLERY", "title": "Diamond Necklace Set", "image": "/b1.webp" },
+                { "id": "p4", "slug": "designer-handbag", "category": "LUXURY ACCESSORIES", "title": "Designer Handbag", "image": "/luxury.webp" }
+              ],
+              "catalogItems": [
+                {
+                  "id": "pr1",
+                  "slug": "diamond-solitaire-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Diamond Solitaire Ring",
+                  "description": "A timeless solitaire ring crafted with precision to highlight brilliance and everyday luxury.",
+                  "image": "/r1.webp",
+                  "gallery": ["/r1.webp", "/r3.webp", "/r2.webp", "/r4.webp"],
+                  "features": [
+                    { "id": "f1", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f2", "label": "Timeless Solitaire Setting", "icon": "flower" },
+                    { "id": "f3", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f4", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                },
+                {
+                  "id": "pr2",
+                  "slug": "eternity-band-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Eternity Band Ring",
+                  "description": "Continuous sparkling stones set in warm gold for effortless stacking and grace.",
+                  "image": "/r2.webp",
+                  "gallery": ["/r1.webp", "/r3.webp", "/r4.webp", "/r7.webp"],
+                  "features": [
+                    { "id": "f5", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f6", "label": "360° Stone Alignment", "icon": "flower" },
+                    { "id": "f7", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f8", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                },
+                {
+                  "id": "pr3",
+                  "slug": "floral-diamond-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Floral Diamond Ring",
+                  "description": "An exquisite floral-inspired ring, crafted with brilliant diamonds that capture timeless beauty and elegance. A perfect blend of modern charm and classic artistry.",
+                  "image": "/r3.webp",
+                  "gallery": ["/r1.webp", "/r3.webp", "/r5.webp", "/r2.webp"],
+                  "features": [
+                    { "id": "f9", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f10", "label": "Floral Inspired Design", "icon": "flower" },
+                    { "id": "f11", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f12", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                },
+                {
+                  "id": "pr4",
+                  "slug": "twist-gold-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Twist Gold Ring",
+                  "description": "Sculpted interwoven bands accented with fine diamonds for a modern silhouette.",
+                  "image": "/r4.webp",
+                  "gallery": ["/r1.webp", "/r3.webp", "/r5.webp", "/r6.webp"],
+                  "features": [
+                    { "id": "f13", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f14", "label": "Sculpted Twist Silhouette", "icon": "flower" },
+                    { "id": "f15", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f16", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                },
+                {
+                  "id": "pr5",
+                  "slug": "halo-engagement-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Halo Engagement Ring",
+                  "description": "Center diamond framed by a luminous halo for maximum fire and elegance.",
+                  "image": "/r5.webp",
+                  "gallery": ["/r1.webp", "/r5.webp", "/r6.webp", "/r7.webp"],
+                  "features": [
+                    { "id": "f17", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f18", "label": "Luminous Halo Frame", "icon": "flower" },
+                    { "id": "f19", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f20", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                },
+                {
+                  "id": "pr6",
+                  "slug": "gemstone-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Gemstone Ring",
+                  "description": "Rich emerald-cut center stone encircled by crisp diamonds in warm gold.",
+                  "image": "/r6.webp",
+                  "gallery": ["/r1.webp", "/r3.webp", "/r5.webp", "/r6.webp"],
+                  "features": [
+                    { "id": "f21", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f22", "label": "Statement Gemstone Cut", "icon": "flower" },
+                    { "id": "f23", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f24", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                },
+                {
+                  "id": "pr7",
+                  "slug": "heart-diamond-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Heart Diamond Ring",
+                  "description": "Romantic heart-shaped centerpiece bordered with delicate pavé diamonds.",
+                  "image": "/r7.webp",
+                  "gallery": ["/r1.webp", "/r2.webp", "/r4.webp", "/r6.webp"],
+                  "features": [
+                    { "id": "f25", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f26", "label": "Heart Pavé Motif", "icon": "flower" },
+                    { "id": "f27", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f28", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                },
+                {
+                  "id": "pr8",
+                  "slug": "leaf-design-ring",
+                  "category": "RINGS COLLECTION",
+                  "collectionName": "Rings Collection",
+                  "title": "Leaf Design Ring",
+                  "description": "Botanical marquise-cut diamond leaves arranged gracefully along gold.",
+                  "image": "/r1.webp",
+                  "gallery": ["/r1.webp", "/r2.webp", "/r4.webp", "/r6.webp"],
+                  "features": [
+                    { "id": "f29", "label": "Premium Craftsmanship", "icon": "diamond" },
+                    { "id": "f30", "label": "Botanical Marquise Cut", "icon": "flower" },
+                    { "id": "f31", "label": "High-Quality Diamonds", "icon": "shield" },
+                    { "id": "f32", "label": "Perfect for Gifting", "icon": "gift" }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Brands": {
+          "variants": {
+            "OrnelBrands1": {
+              "badge": "OUR BRANDS",
+              "title": "Discover Our Exclusive Brands",
+              "subtitle": "A curated portfolio of renowned fashion, jewellery and luxury brands, brought together under one roof.",
+              "items": [
+                { "id": "b1", "name": "ZARINA", "subtitle": "COUTURE", "logo": "/zarina.webp" },
+                { "id": "b2", "name": "VELORE", "subtitle": "FASHION", "logo": "/velore.webp" },
+                { "id": "b3", "name": "MONTEX", "subtitle": "APPAREL", "logo": "/montex.webp" },
+                { "id": "b4", "name": "ELVIRA", "subtitle": "JEWELLERY", "logo": "/elvira.webp" },
+                { "id": "b5", "name": "LUXARA", "subtitle": "ACCESSORIES", "logo": "/luxara.webp" },
+                { "id": "b6", "name": "NOVEA", "subtitle": "LUXURY WEAR", "logo": "/novea.webp" },
+                { "id": "b7", "name": "CAVERO", "subtitle": "FINE JEWELS", "logo": "/cavero.webp" },
+                { "id": "b8", "name": "ORLEEN", "subtitle": "TIMEPIECES", "logo": "/orleen.webp" }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "OrnelTestimonials1": {
+              "badge": "TESTIMONIALS",
+              "title": "What Our Customers Say",
+              "subtitle": "Real stories from our valued customers who love our collection and service.",
+              "items": [
+                {
+                  "id": "t1",
+                  "quote": "The jewellery collection is absolutely stunning. The craftsmanship, quality and attention to detail are truly impressive. A wonderful shopping experience!",
+                  "name": "Aditi Sharma",
+                  "role": "FASHION ENTHUSIAST",
+                  "avatar": "/h3.webp"
+                },
+                {
+                  "id": "t2",
+                  "quote": "Beautiful designs and exceptional quality. The team was very helpful in finding the perfect piece for my special occasion.",
+                  "name": "Rohan Mehta",
+                  "role": "VALUED CUSTOMER",
+                  "avatar": "/h2.webp"
+                },
+                {
+                  "id": "t3",
+                  "quote": "I'm extremely happy with my purchase. The collection is elegant, unique and perfect for every occasion. Highly recommended!",
+                  "name": "Neha Kapoor",
+                  "role": "LOYAL CUSTOMER",
+                  "avatar": "/h3.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "OrnelGallery1": {
+              "badge": "OUR GALLERY",
+              "title": "Gallery Collection",
+              "subtitle": "A glimpse of our exquisite jewellery, timeless designs, and elegant craftsmanship.",
+              "items": [
+                { "id": "g1", "title": "Bridal Necklace & Earrings", "image": "/r6.webp", "featured": true },
+                { "id": "g2", "title": "Solitaire Gold Ring", "image": "/r5.webp" },
+                { "id": "g3", "title": "Teardrop Diamond Earrings", "image": "/r4.webp" },
+                { "id": "g4", "title": "Diamond Bangles", "image": "/luxury.webp" },
+                { "id": "g5", "title": "Botanical Leaf Ring", "image": "/r3.webp" },
+                { "id": "g6", "title": "Statement Choker Set", "image": "/j.webp" },
+                { "id": "g7", "title": "Cocktail Ring Styling", "image": "/r7.webp" }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "OrnelFaq1": {
+              "badge": "FAQs",
+              "title": "Frequently Asked Questions",
+              "subtitle": "Find quick answers to common queries about our jewellery, orders, and services.",
+              "image": "/about1.webp",
+              "items": [
+                {
+                  "id": "faq1",
+                  "question": "What types of jewellery does ORNEL offer?",
+                  "answer": "We offer a wide range of jewellery including rings, earrings, necklaces, bracelets, bangles, and pendants, crafted with elegant designs and premium quality."
+                },
+                {
+                  "id": "faq2",
+                  "question": "Are your jewellery pieces certified?",
+                  "answer": "Yes, every gold and gemstone piece is hallmarked and accompanied by authenticity documentation for complete transparency."
+                },
+                {
+                  "id": "faq3",
+                  "question": "Can I customize a jewellery design?",
+                  "answer": "Yes, our studio accepts bespoke sizing, metal tone preferences, and custom stone consultations through our enquiry page."
+                },
+                {
+                  "id": "faq4",
+                  "question": "Do you offer international shipping?",
+                  "answer": "Yes, we provide insured worldwide shipping with protective luxury packaging and tracking updates."
+                },
+                {
+                  "id": "faq5",
+                  "question": "How do I care for my jewellery?",
+                  "answer": "Store pieces separately in soft pouches, avoid direct perfume or harsh chemicals, and wipe gently with a lint-free cloth."
+                }
+              ]
+            }
+          }
+        },
+        "CtaBanner": {
+          "variants": {
+            "OrnelCtaBanner1": {
+              "badge": "EXCLUSIVE COLLECTION",
+              "titleLines": ["Discover Timeless", "Elegance Today"],
+              "description": "Explore our latest collection of jewellery and fashion accessories, crafted for every special occasion.",
+              "ctaLabel": "EXPLORE COLLECTION",
+              "ctaHref": "/collections",
+              "backgroundImage": "/b2.webp"
+            }
+          }
+        },
+        "Awards": {
+          "variants": {
+            "OrnelAwards1": {
+              "badge": "AWARDS & RECOGNITION",
+              "title": "Our Awards & Achievements",
+              "subtitle": "Recognized for our commitment to exceptional quality, innovative designs and customer satisfaction.",
+              "items": [
+                {
+                  "id": "a1",
+                  "year": "2024",
+                  "title": "Best Luxury Brand of the Year",
+                  "description": "Honored for our premium collections and timeless designs.",
+                  "image": "/a1.webp"
+                },
+                {
+                  "id": "a2",
+                  "year": "2023",
+                  "title": "Excellence in Design Innovation",
+                  "description": "Recognized for our creative design and modern craftsmanship.",
+                  "image": "/a2.webp"
+                },
+                {
+                  "id": "a3",
+                  "year": "2022",
+                  "title": "Customer Trust Excellence Award",
+                  "description": "Awarded for outstanding customer satisfaction and loyalty.",
+                  "image": "/a4.webp"
+                },
+                {
+                  "id": "a4",
+                  "year": "2021",
+                  "title": "Premium Quality Recognition",
+                  "description": "Acknowledged for our uncompromising quality standards.",
+                  "image": "/a5.webp"
+                },
+                {
+                  "id": "a5",
+                  "year": "2020",
+                  "title": "Craftsmanship Excellence Award",
+                  "description": "Celebrated for our superior artistry and attention to detail.",
+                  "image": "/a1.webp"
+                },
+                {
+                  "id": "a6",
+                  "year": "2019",
+                  "title": "Rising Luxury Brand Award",
+                  "description": "Recognized for our rapid growth and strong market presence.",
+                  "image": "/a4.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Blog": {
+          "variants": {
+            "OrnelBlog1": {
+              "badge": "OUR BLOGS",
+              "title": "Latest Articles & Insights",
+              "subtitle": "Explore expert tips, style guides and the latest trends in jewellery and fashion.",
+              "items": [
+                {
+                  "id": "bl1",
+                  "slug": "top-jewellery-trends-season",
+                  "category": "JEWELLERY TRENDS",
+                  "date": "27 NOV 2026",
+                  "title": "Top Jewellery Trends You'll Love This Season",
+                  "image": "/b1.webp",
+                  "excerpt": "Editorial highlights on gemstone cuts, layering, and timeless silhouettes."
+                },
+                {
+                  "id": "bl2",
+                  "slug": "how-to-choose-perfect-jewellery",
+                  "category": "STYLE GUIDE",
+                  "date": "24 NOV 2026",
+                  "title": "How to Choose the Perfect Jewellery for Any Occasion",
+                  "image": "/b2.webp",
+                  "excerpt": "Pairing couture necklines and evening attire with balanced statement pieces."
+                },
+                {
+                  "id": "bl3",
+                  "slug": "thoughtful-jewellery-gifts",
+                  "category": "GIFTING IDEAS",
+                  "date": "20 NOV 2026",
+                  "title": "Thoughtful Jewellery Gifts for Your Loved Ones",
+                  "image": "/b3.webp",
+                  "excerpt": "Curated keepsake ideas for milestones, weddings, and celebrations."
+                }
+              ],
+              "detail": {
+                "heading": "BLOG DETAILS",
+                "title": "How to Choose the Perfect Jewellery for Every Occasion",
+                "date": "Dec 10, 2026",
+                "author": "ORNEL",
+                "tag": "Jewellery Tips",
+                "image": "/b2.webp",
+                "paragraphs": [
+                  "Jewellery has the power to elevate any look, add a personal touch, and make every occasion more memorable. With so many designs and styles available, choosing the right piece can sometimes feel overwhelming. Here's a simple guide to help you select jewellery that perfectly matches the occasion, your outfit, and your personal style."
+                ],
+                "points": [
+                  {
+                    "id": "bp1",
+                    "title": "Match Jewellery with the Occasion",
+                    "description": "Every occasion calls for a different style. For everyday wear, choose lightweight and minimal designs. For special events such as weddings, parties, or celebrations, go for statement pieces that add a touch of luxury.",
+                    "icon": "calendar"
+                  },
+                  {
+                    "id": "bp2",
+                    "title": "Consider Your Outfit and Style",
+                    "description": "Your jewellery should complement your outfit, not overpower it. Pair traditional ensembles with classic designs, and opt for modern, sleek pieces with contemporary or western wear for a balanced and cohesive look.",
+                    "icon": "dress"
+                  },
+                  {
+                    "id": "bp3",
+                    "title": "Choose Quality and Timeless Designs",
+                    "description": "Invest in well-crafted pieces that blend quality with elegance. Timeless designs not only enhance your look today but also remain stylish and relevant for years to come.",
+                    "icon": "diamond"
+                  }
+                ],
+                "quote": "The right piece of jewellery doesn't just complete your look — it expresses your personality and makes the occasion truly special.",
+                "conclusion": "Choosing the perfect jewellery is all about finding the right balance between the occasion, your outfit, and your personal style. With the right piece, you can add elegance, confidence, and a lasting impression to every moment.",
+                "shareHeading": "Share This Post:",
+                "recentHeading": "Recent Blogs",
+                "recentItems": [
+                  {
+                    "id": "rb1",
+                    "slug": "top-jewellery-trends-season",
+                    "title": "Top Jewellery Trends to Watch This Year",
+                    "date": "Dec 05, 2026",
+                    "image": "/b1.webp"
+                  },
+                  {
+                    "id": "rb2",
+                    "slug": "how-to-care-jewellery-home",
+                    "title": "How to Care for Your Jewellery at Home",
+                    "date": "Nov 28, 2026",
+                    "image": "/b3.webp"
+                  },
+                  {
+                    "id": "rb3",
+                    "slug": "timeless-appeal-classic-jewellery",
+                    "title": "The Timeless Appeal of Classic Jewellery Designs",
+                    "date": "Nov 20, 2026",
+                    "image": "/b1.webp"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "OrnelWhyChooseUs1": {
+              "badge": "WHY CHOOSE US",
+              "titleLines": ["Excellence in", "Every Detail"],
+              "description": "We go beyond just creating jewellery — we craft timeless pieces with purity, precision and a commitment to your trust.",
+              "image": "/why-choose-us.webp",
+              "features": [
+                {
+                  "id": "w1",
+                  "title": "ASSURED PURITY",
+                  "description": "Certified gold and genuine gemstones for complete peace of mind.",
+                  "icon": "diamond"
+                },
+                {
+                  "id": "w2",
+                  "title": "EXPERT CRAFTSMANSHIP",
+                  "description": "Intricate designs brought to life by skilled artisans with years of experience.",
+                  "icon": "hammer"
+                },
+                {
+                  "id": "w3",
+                  "title": "TRUSTED & TRANSPARENT",
+                  "description": "Ethical sourcing, fair practices and a legacy of customer trust.",
+                  "icon": "award"
+                }
+              ]
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "OrnelTeam1": {
+              "badge": "OUR TEAM",
+              "title": "Meet Our Experts",
+              "subtitle": "A passionate team of professionals dedicated to bringing you exceptional designs, quality and a seamless experience.",
+              "aboutHeadingPrefix": "ABOUT",
+              "connectHeadingPrefix": "CONNECT WITH",
+              "items": [
+                {
+                  "id": "tm1",
+                  "slug": "aarav-mehra",
+                  "firstName": "Aarav",
+                  "name": "Aarav Mehra",
+                  "role": "FOUNDER & CEO",
+                  "image": "/h2.webp",
+                  "summary": "Aarav Mehra is the founder and CEO of ORNEL, with a vision to redefine modern luxury through timeless design, exceptional craftsmanship and a customer-first approach.",
+                  "bio": "With over 15 years of experience in the fashion and luxury industry, Aarav has played a pivotal role in shaping ORNEL into a trusted and admired brand. His passion for quality, innovation and ethical business practices continues to drive the brand's growth and global presence.",
+                  "highlights": [
+                    { "id": "h1", "labelLines": ["15+", "Years of", "Experience"], "icon": "diamond" },
+                    { "id": "h2", "labelLines": ["Leadership", "& Innovation"], "icon": "users" },
+                    { "id": "h3", "labelLines": ["Brand", "Strategy"], "icon": "award" },
+                    { "id": "h4", "labelLines": ["Sustainable", "Growth"], "icon": "leaf" }
+                  ],
+                  "socials": {
+                    "linkedin": "https://linkedin.com",
+                    "instagram": "https://instagram.com",
+                    "facebook": "https://facebook.com"
+                  }
+                },
+                {
+                  "id": "tm2",
+                  "slug": "riya-khanna",
+                  "firstName": "Riya",
+                  "name": "Riya Khanna",
+                  "role": "CREATIVE DIRECTOR",
+                  "image": "/h3.webp",
+                  "summary": "Riya Khanna leads creative direction at ORNEL, blending editorial silhouettes with heirloom jewellery aesthetics.",
+                  "bio": "Riya oversees seasonal collections, runway styling, and brand storytelling with a sharp focus on detail, texture, and modern elegance.",
+                  "highlights": [
+                    { "id": "h5", "labelLines": ["10+", "Years in", "Couture"], "icon": "diamond" },
+                    { "id": "h6", "labelLines": ["Editorial", "Direction"], "icon": "users" },
+                    { "id": "h7", "labelLines": ["Design", "Recognition"], "icon": "award" },
+                    { "id": "h8", "labelLines": ["Artisan", "Craft"], "icon": "leaf" }
+                  ],
+                  "socials": {
+                    "linkedin": "https://linkedin.com",
+                    "instagram": "https://instagram.com",
+                    "facebook": "https://facebook.com"
+                  }
+                },
+                {
+                  "id": "tm3",
+                  "slug": "karan-malhotra",
+                  "firstName": "Karan",
+                  "name": "Karan Malhotra",
+                  "role": "PRODUCT HEAD",
+                  "image": "/h2.webp",
+                  "summary": "Karan Malhotra directs product development and gemstone sourcing across ORNEL's apparel and jewellery lines.",
+                  "bio": "With deep expertise in precision manufacturing and quality assurance, Karan ensures every piece meets strict luxury standards.",
+                  "highlights": [
+                    { "id": "h9", "labelLines": ["12+", "Years in", "Luxury"], "icon": "diamond" },
+                    { "id": "h10", "labelLines": ["Team", "Mentorship"], "icon": "users" },
+                    { "id": "h11", "labelLines": ["Quality", "Standards"], "icon": "award" },
+                    { "id": "h12", "labelLines": ["Ethical", "Sourcing"], "icon": "leaf" }
+                  ],
+                  "socials": {
+                    "linkedin": "https://linkedin.com",
+                    "instagram": "https://instagram.com",
+                    "facebook": "https://facebook.com"
+                  }
+                },
+                {
+                  "id": "tm4",
+                  "slug": "meera-sinha",
+                  "firstName": "Meera",
+                  "name": "Meera Sinha",
+                  "role": "OPERATIONS MANAGER",
+                  "image": "/h3.webp",
+                  "summary": "Meera Sinha manages client experience, studio logistics, and cross-market operations for ORNEL.",
+                  "bio": "Meera brings structured execution and personalized hospitality, ensuring every client journey feels effortless from inquiry to delivery.",
+                  "highlights": [
+                    { "id": "h13", "labelLines": ["9+", "Years in", "Operations"], "icon": "diamond" },
+                    { "id": "h14", "labelLines": ["Client", "Relations"], "icon": "users" },
+                    { "id": "h15", "labelLines": ["Service", "Excellence"], "icon": "award" },
+                    { "id": "h16", "labelLines": ["Responsible", "Logistics"], "icon": "leaf" }
+                  ],
+                  "socials": {
+                    "linkedin": "https://linkedin.com",
+                    "instagram": "https://instagram.com",
+                    "facebook": "https://facebook.com"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "OrnelContact1": {
+              "badge": "CONTACT US",
+              "title": "Send Us Your Questions!",
+              "subtitle": "Have a question about our collections, custom designs, or services? Drop us a message below and our team will get back to you soon.",
+              "image": "/r5.webp",
+              "form": {
+                "nameLabel": "Your Name",
+                "namePlaceholder": "Enter your name",
+                "emailLabel": "Your Email",
+                "emailPlaceholder": "Enter your email",
+                "phoneLabel": "Your Phone",
+                "phonePlaceholder": "Enter your phone",
+                "subjectLabel": "Subject",
+                "subjectPlaceholder": "Select Subject",
+                "subjects": [
+                  "General Inquiry",
+                  "Custom Jewellery Design",
+                  "Order & Shipping",
+                  "Store Appointment"
+                ],
+                "messageLabel": "Your Message",
+                "messagePlaceholder": "Enter your message",
+                "submitLabel": "Send Message"
+              },
+              "thankYou": {
+                "badge": "THANK YOU",
+                "title": "Message Sent Successfully",
+                "description": "Thank you for contacting ORNEL. Our team has received your inquiry and will get back to you shortly.",
+                "ctaLabel": "Send Another Message",
+                "secondaryLabel": "Back to Home",
+                "secondaryHref": "/"
+              },
+              "info": {
+                "badge": "GET IN TOUCH",
+                "title": "Contact Information",
+                "subtitle": "We'd love to hear from you! Reach out to us for inquiries, custom requests, or store details.",
+                "items": [
+                  {
+                    "id": "ci1",
+                    "label": "Our Address",
+                    "value": "123 Jewellery Street, New York, NY 10001, USA",
+                    "icon": "map"
+                  },
+                  {
+                    "id": "ci2",
+                    "label": "Phone Number",
+                    "value": "+1 000 000 000, +1 000 000 000",
+                    "icon": "phone"
+                  },
+                  {
+                    "id": "ci3",
+                    "label": "Email Address",
+                    "value": "support@xyz.com",
+                    "icon": "mail"
+                  }
+                ],
+                "mapLabel": "New York",
+                "mapEmbedUrl": "https://www.google.com/maps?q=New+York,+NY+10001,+USA&output=embed"
+              }
+            }
+          }
+        },
+        "PrivacyPolicy": {
+          "variants": {
+            "OrnelPrivacyPolicy1": {
+              "badge": "PRIVACY POLICY",
+              "title": "Privacy Policy",
+              "subtitle": "At ORNEL, your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you visit our website, make an enquiry, or interact with our services.",
+              "lastUpdated": "Dec 10, 2026",
+              "sections": [
+                {
+                  "id": "pp1",
+                  "heading": "Information We Collect",
+                  "body": "We may collect personal details such as your name, email address, phone number, and any other information you provide through our forms or enquiries."
+                },
+                {
+                  "id": "pp2",
+                  "heading": "How We Use Your Information",
+                  "body": "Your information is used to respond to your enquiries, provide product or service details, improve our website experience, and keep you updated about our collections and offers."
+                },
+                {
+                  "id": "pp3",
+                  "heading": "Data Protection",
+                  "body": "We take appropriate security measures to protect your information from unauthorized access, alteration, disclosure, or misuse."
+                },
+                {
+                  "id": "pp4",
+                  "heading": "Third-Party Services",
+                  "body": "We do not sell or share your personal information with third parties, except when required by law or to provide our services (such as trusted payment or communication partners)."
+                },
+                {
+                  "id": "pp5",
+                  "heading": "Cookies",
+                  "body": "Our website may use cookies to enhance your browsing experience, analyze site performance, and understand user preferences."
+                },
+                {
+                  "id": "pp6",
+                  "heading": "Your Rights",
+                  "body": "You can request to access, update, or delete your personal information by contacting us through our website."
+                },
+                {
+                  "id": "pp7",
+                  "heading": "Changes to This Policy",
+                  "body": "We may update this Privacy Policy from time to time. Any changes will be reflected on this page with a revised date."
+                }
+              ]
+            }
+          }
+        },
+        "TermsAndConditions": {
+          "variants": {
+            "OrnelTermsAndConditions1": {
+              "badge": "TERMS & CONDITIONS",
+              "title": "Terms and Conditions",
+              "subtitle": "Welcome to ORNEL. By accessing or using our website, browsing our collections, or submitting an enquiry, you agree to comply with the following terms and conditions.",
+              "lastUpdated": "Dec 10, 2026",
+              "sections": [
+                {
+                  "id": "tc1",
+                  "heading": "Acceptance of Terms",
+                  "body": "By visiting this website or interacting with our services, you confirm that you have read, understood, and agreed to be bound by these Terms and Conditions."
+                },
+                {
+                  "id": "tc2",
+                  "heading": "Collections, Products & Information",
+                  "body": "All descriptions, imagery, specifications, and availability details shown for fashion, jewellery, and luxury accessories are for informational purposes and may be updated without prior notice."
+                },
+                {
+                  "id": "tc3",
+                  "heading": "Enquiries, Orders & Custom Requests",
+                  "body": "Submitting an enquiry or custom design request does not constitute a final sale until confirmed in writing by ORNEL, including applicable sizing, pricing, and delivery terms."
+                },
+                {
+                  "id": "tc4",
+                  "heading": "Intellectual Property",
+                  "body": "All logos, editorial photography, layouts, text, and brand assets displayed on this site are the property of ORNEL or its respective licensors and may not be reproduced without permission."
+                },
+                {
+                  "id": "tc5",
+                  "heading": "Limitation of Liability",
+                  "body": "ORNEL is not liable for indirect, incidental, or consequential damages arising from temporary site unavailability, third-party links, or reliance on general content."
+                },
+                {
+                  "id": "tc6",
+                  "heading": "Changes to Terms",
+                  "body": "We reserve the right to revise these Terms and Conditions at any time. Updated terms take effect upon publication with a revised date."
+                }
+              ]
+            }
+          }
+        },
+        "Disclaimer": {
+          "variants": {
+            "OrnelDisclaimer1": {
+              "badge": "DISCLAIMER",
+              "title": "Disclaimer",
+              "subtitle": "The information provided on the ORNEL website is for general informational purposes only. By using this site, you acknowledge and agree to the following disclaimer.",
+              "lastUpdated": "Dec 10, 2026",
+              "sections": [
+                {
+                  "id": "dc1",
+                  "heading": "General Information",
+                  "body": "All content, product descriptions, styling notes, and articles published on this website are presented in good faith for general guidance only. ORNEL makes no representation or warranty regarding the completeness or reliability of any information."
+                },
+                {
+                  "id": "dc2",
+                  "heading": "Product Appearance & Imagery",
+                  "body": "We make every effort to display the colors, gemstone cuts, textures, and finishes of our fashion, jewellery, and luxury accessories accurately. Actual appearance may vary slightly depending on lighting, photography, and your device screen settings."
+                },
+                {
+                  "id": "dc3",
+                  "heading": "External Links",
+                  "body": "Our website may contain links to third-party platforms or social media channels. ORNEL does not control, endorse, or assume responsibility for the content, privacy practices, or availability of external sites."
+                },
+                {
+                  "id": "dc4",
+                  "heading": "No Professional Advice",
+                  "body": "Nothing on this website constitutes legal, financial, investment, or valuation advice. Gemstone certifications and pricing should be confirmed directly with our studio prior to purchase."
+                },
+                {
+                  "id": "dc5",
+                  "heading": "Updates to This Disclaimer",
+                  "body": "ORNEL reserves the right to amend or update this Disclaimer at any time without prior notice. Changes take effect once posted on this page with a revised date."
+                }
+              ]
+            }
+          }
+        },
+        "Enquire": {
+          "variants": {
+            "OrnelEnquire1": {
+              "badge": "ENQUIRE NOW",
+              "title": "Interested in Our Collections?",
+              "subtitle": "Share your requirements with us and our team will get in touch with you shortly.",
+              "image": "/r1.webp",
+              "formTitle": "Enquiry Form",
+              "form": {
+                "nameLabel": "Your Name",
+                "namePlaceholder": "Enter your name",
+                "emailLabel": "Your Email",
+                "emailPlaceholder": "Enter your email",
+                "phoneLabel": "Your Phone",
+                "phonePlaceholder": "Enter your phone",
+                "collectionLabel": "Interested In",
+                "collectionPlaceholder": "Select Collection",
+                "collections": [
+                  "Bridal Jewellery",
+                  "Fine Necklaces & Sets",
+                  "Rings & Earrings",
+                  "Luxury Couture",
+                  "Custom Pieces"
+                ],
+                "messageLabel": "Your Message",
+                "messagePlaceholder": "Tell us your requirements...",
+                "submitLabel": "Submit Enquiry"
+              },
+              "thankYou": {
+                "badge": "THANK YOU",
+                "title": "Enquiry Submitted Successfully",
+                "description": "Thank you for your interest in ORNEL. Our concierge team will reach out to you shortly.",
+                "ctaLabel": "Submit Another Enquiry"
+              },
+              "highlights": [
+                {
+                  "id": "eh1",
+                  "title": "Exclusive Collections",
+                  "icon": "diamond"
+                },
+                {
+                  "id": "eh2",
+                  "title": "Certified Quality",
+                  "icon": "shield"
+                },
+                {
+                  "id": "eh3",
+                  "title": "Customization Options",
+                  "icon": "pencil"
+                },
+                {
+                  "id": "eh4",
+                  "title": "Dedicated Support",
+                  "icon": "headset"
+                }
+              ]
+            }
+          }
+        },
+        "Footer": {
+          "variants": {
+            "OrnelFooter1": {
+              "logo": "/logo.png",
+              "about": "A premium destination for timeless fashion, jewellery and luxury collections that celebrate style and elegance.",
+              "socials": [
+                { "platform": "instagram", "href": "https://instagram.com" },
+                { "platform": "facebook", "href": "https://facebook.com" },
+                { "platform": "youtube", "href": "https://youtube.com" },
+                { "platform": "pinterest", "href": "https://pinterest.com" }
+              ],
+              "columns": [
+                {
+                  "heading": "QUICK LINKS",
+                  "links": [
+                    { "title": "Home", "path": "/" },
+                    { "title": "About Us", "path": "/about" },
+                    { "title": "Our Collections", "path": "/collections" },
+                    { "title": "Our Products", "path": "/products" },
+                    { "title": "Gallery", "path": "/gallery" },
+                    { "title": "Blogs", "path": "/blogs" },
+                    { "title": "Testimonials", "path": "/testimonials" }
+                  ]
+                },
+                {
+                  "heading": "COMPANY",
+                  "links": [
+                    { "title": "Mission and Vision", "path": "/mission-vision" },
+                    { "title": "Why Choose Us", "path": "/why-choose-us" },
+                    { "title": "Awards", "path": "/awards" },
+                    { "title": "Brands", "path": "/brands" },
+                    { "title": "FAQ", "path": "/faqs" },
+                    { "title": "Contact Us", "path": "/contact" }
+                  ]
+                },
+                {
+                  "heading": "POLICIES",
+                  "links": [
+                    { "title": "Privacy Policy", "path": "/privacy-policy" },
+                    { "title": "Terms and Conditions", "path": "/terms" },
+                    { "title": "Disclaimer", "path": "/disclaimer" }
+                  ]
+                }
+              ],
+              "contactHeading": "CONTACT INFO",
+              "addressLines": [
+                "123 Jewellery Street, ",
+                "New York, NY 10001, USA"
+              ],
+              "phone": "+1000000000",
+              "email": "support@xyz.com",
+              "copyright": "© 2026 ORNEL. All Rights Reserved.",
+              "poweredBy": {
+                "label": "Powered by",
+                "name": "Lestow",
+                "href": "https://lestow.com"
+              },
+              "tagline": "FASHION & LUXURY"
+            }
+          }
+        }
+      }
+    }
+  }
+}
